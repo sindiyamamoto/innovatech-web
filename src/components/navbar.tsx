@@ -33,7 +33,7 @@ const links: NavlinkType[] = [
 
 export function Navbar() {
   return (
-    <header className="w-full bg-background">
+    <header className="w-full bg-background sticky top-0 left-0 border-b border-muted shadow-sm">
       <div className="mx-auto px-5 xl:max-w-7xl py-4 w-full flex items-center justify-between">
         <Link href="/">
           <Image

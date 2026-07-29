@@ -1,0 +1,412 @@
+{
+  "pbtResults": {
+    "20. PBT — Property 1: `buildMetadata()` canonical nunca contém query params": {
+      "status": "passed"
+    },
+    "21. PBT — Property 2: `buildMetadata()` nunca retorna campos de texto vazios ou `undefined`": {
+      "status": "passed"
+    },
+    "22. PBT — Property 3: `buildBreadcrumbJsonLd()` preserva ordem e contagem dos itens": {
+      "status": "passed"
+    },
+    "23. PBT — Property 4: `buildLocalBusinessJsonLd()` retorna `null` para endereço incompleto": {
+      "status": "passed"
+    }
+  },
+  "executionHistory": {
+    "1. Criar `src/lib/seo/metadata.ts` com helper `buildMetadata()`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842465210
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842478217
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842846881
+      }
+    ],
+    "2. Criar `src/lib/seo/address.ts` com a constante de endereço físico da empresa": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842465315
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842854763
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842993336
+      }
+    ],
+    "3. Criar `src/lib/seo/jsonld.ts` com helpers `buildOrganizationJsonLd()`, `buildBreadcrumbJsonLd()` e `buildLocalBusinessJsonLd()`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842465463
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842997131
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784843223750
+      }
+    ],
+    "4. Configurar `metadataBase`, `title.template` e JSON-LD `Organization` em `app/layout.tsx`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842465583
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784843227647
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784843543799
+      }
+    ],
+    "5. Criar `app/sitemap.ts` cobrindo todas as rotas públicas estáticas e entradas dinâmicas de produtos": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842465677
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784843547527
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844001045
+      }
+    ],
+    "6. Criar `app/robots.ts` referenciando o sitemap e bloqueando `/api/`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842465807
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844005055
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844155440
+      }
+    ],
+    "7. Home (`app/page.tsx`) — metadata estática via `buildMetadata()` + confirmar `priority` no hero": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842465967
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844163546
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844474338
+      }
+    ],
+    "8. Quem Somos (`app/quem-somos/page.tsx`) — metadata estática + `BreadcrumbList` JSON-LD (Home → Quem Somos)": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842466131
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844483030
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844634209
+      }
+    ],
+    "9. Serviços — lista (`app/servicos/page.tsx`) — metadata estática + `BreadcrumbList` JSON-LD (Home → Serviços)": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842466334
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844642003
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844811610
+      }
+    ],
+    "10. Produtos — lista (`app/produtos/page.tsx`) — metadata estática via `buildMetadata()` com `canonicalPath: \"/produtos\"`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842466488
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844820684
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844918988
+      }
+    ],
+    "11. Produtos — detalhe (`app/produtos/[slug]/page.tsx`) — `generateMetadata` dinâmica + `BreadcrumbList` JSON-LD (Home → Produtos → [nome])": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842466657
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784844928106
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845065274
+      }
+    ],
+    "12. Contato (`app/fale-conosco/page.tsx`) — metadata estática + `LocalBusiness` JSON-LD usando `COMPANY_ADDRESS`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842466797
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845072844
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845211458
+      }
+    ],
+    "13. Mapa (`app/mapa/page.tsx`) — metadata mínima estática (`title`, `description`, `canonical: \"/mapa\"`)": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842466935
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845219536
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845322366
+      }
+    ],
+    "14. Auditar todas as imagens de conteúdo: `next/image` em uso, `alt` presente e descritivo": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842467030
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845331359
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845591462
+      }
+    ],
+    "15. Marcar `priority` na imagem hero de cada template que use `next/image`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842467148
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845600005
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845640574
+      }
+    ],
+    "16. Rodar Lighthouse mobile em cada template — validar LCP < 2.5s, INP < 200ms, CLS < 0.1 (score ≥ 90)": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842467317
+      },
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784845648822
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784846142632
+      }
+    ],
+    "17. Revisar uso de `\"use client\"` — manter apenas onde há interatividade real (ex: `framer-motion`)": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842467561
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784847607314
+      }
+    ],
+    "18. Criar `scripts/audit-metadata.ts` com funções `collectMetadata()` e `checkDuplicates()`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842467733
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784846147583
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784847611918
+      }
+    ],
+    "19. Integrar `scripts/audit-metadata.ts` ao script `build` em `package.json`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842467876
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784847622986
+      }
+    ],
+    "20. PBT — Property 1: `buildMetadata()` canonical nunca contém query params": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842468018
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784846148383
+      }
+    ],
+    "21. PBT — Property 2: `buildMetadata()` nunca retorna campos de texto vazios ou `undefined`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842468187
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784846149133
+      }
+    ],
+    "22. PBT — Property 3: `buildBreadcrumbJsonLd()` preserva ordem e contagem dos itens": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842468421
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784846150051
+      }
+    ],
+    "23. PBT — Property 4: `buildLocalBusinessJsonLd()` retorna `null` para endereço incompleto": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842468633
+      }
+    ],
+    "24. PBT — Property 5: `checkDuplicates()` detecta toda duplicata de `title`": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842468814
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784847632073
+      }
+    ],
+    "25. Rodar `next build` sem erros e conferir metadata renderizada (view-source) em cada template": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842468968
+      },
+      {
+        "executionId": "26cc10e8-7c82-4ff6-82f4-bab17efce7a5",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784847633402
+      }
+    ],
+    "26. Validar JSON-LD no Rich Results Test do Google para cada tipo de página com dados estruturados": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842469176
+      }
+    ],
+    "27. Confirmar `sitemap.xml` e `robots.txt` acessíveis e corretos em produção": [
+      {
+        "executionId": "1e898140-d49e-417b-89d9-a0e29de6b43b",
+        "chatSessionId": "sess_0945b540-b5b1-4d48-b91f-3eadad2973af",
+        "timestamp": 1784842469333
+      }
+    ]
+  }
+}

@@ -17,19 +17,19 @@ const sections: FooterSectionType[] = [
     refs: [
       {
         label: "Customização do AgroNet",
-        href: "/servicos/customizacao-e-solucoes-personalizadas",
+        href: "/servicos#customizacao",
       },
       {
         label: "Desenvolvimento de Aplicações",
-        href: "/servicos/desenvolvimento-de-aplicacoes",
+        href: "/servicos#desenvolvimento",
       },
       {
         label: "Prova de Conceito (PoC)",
-        href: "/servicos/prova-de-conceito-e-validacao-de-conectividade",
+        href: "/servicos#prova-de-conceito",
       },
       {
         label: "Locação de AgroNet",
-        href: "/servicos/locacao-de-equipamentos-e-projetos-temporarios",
+        href: "/servicos#locacao",
       },
     ],
   },
@@ -91,7 +91,7 @@ export function Footer() {
               />
               <span className="text-tertiary-foreground">
                 Engenharia avançada em telecomunicações. Desenvolvemos soluções
-                em hardware, software embarcado, conectividade celular (até 5G),
+                em hardware, software embarcado, conectividade celular privada (até 5G),
                 VoLTE e IoT.
               </span>
             </Link>

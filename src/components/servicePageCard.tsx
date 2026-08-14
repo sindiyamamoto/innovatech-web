@@ -15,14 +15,13 @@ export function ServiceDetailCard({
 }: ServiceDetailCardProps) {
   return (
     <article className="group w-full max-w-[394px] overflow-hidden rounded-[10px] border border-tertiary/40 bg-muted transition-shadow duration-300 lg:grid lg:h-[280px] lg:max-w-[630px] lg:grid-cols-[280px_minmax(0,1fr)] lg:hover:shadow-md">
-      <div className="h-[150px] w-full overflow-hidden lg:h-[280px] lg:w-[280px]">
+      <div className="w-full overflow-hidden lg:h-full fulllg:w-full">
         <Image
           src={imagem}
           alt={descricao}
           width={394}
           height={280}
-          sizes="(max-width: 1023px) calc(100vw - 40px), 280px"
-          className="h-full w-full object-cover"
+          className="h-auto w-full object-contain lg:h-full "
         />
       </div>
 

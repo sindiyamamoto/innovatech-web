@@ -57,9 +57,9 @@ export function MobileMenu({ links }: MobileMenuProps) {
           ))}
         </ul>
 
-        <Link href="/fale-conosco" className="w-full mt-3">
+        <a href="/fale-conosco" className="w-full mt-3">
           <Button variant="primary" size={"default"}>Solicitar Contato</Button>
-        </Link>
+        </a>
       </nav>
     </div>
   );
